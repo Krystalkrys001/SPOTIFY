@@ -117,8 +117,7 @@ work.
 - Market concentration (United States at ~60 percent) has not yet been cross-checked against
 whether that reflects genuine listening concentration or a sampling/reporting bias in how the
 dataset was compiled. Worth stating plainly rather than treating as settled.
-*[Add anything else you know is a real limitation of this dataset that I wouldn't know from the
-dashboard alone.]*
+
 
 ## Repository Structure
 ```
@@ -132,8 +131,9 @@ dashboard alone.]*
 ```
 
 ## Links
-- Medium article: [add link once published]
-- LinkedIn post: [add link once published]
+- Medium article: [https://medium.com/@ulasistanley1/analyzing-spotify-dataset-containing-500-artists-and-8-million-streams-taught-me-about-trusting-a-e3554b14829a?sharedUserId=ulasistanley1]
+- 
+- LinkedIn post: [https://lnkd.in/p/eQYuGhsq]
 
 ## Author
 **Ulasi Chukwuma Obinna**
